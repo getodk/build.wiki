@@ -1,6 +1,6 @@
 Thanks to [jluis859](https://github.com/jluis859) for these instructions.
 
-# Create a dir install "mycentos" is your centos dir
+# Create a dir install in "mycentos" (that is your centos dir).
 mkdir /home/mycentos/install/
 cd /home/mycentos/install/
 
@@ -25,7 +25,7 @@ cd yaml-0.1.4
 make
 make install
 
-# back
+#back
 cd ..
 
 wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p0.tar.gz
@@ -35,7 +35,7 @@ cd ruby-1.9.3-p0
 make
 make install
 
-# back
+#back
 cd ..
 
 # Install Rails
@@ -46,10 +46,10 @@ sudo gem install rails
 sudo gem install bundle
 
 # Install Tokyo Tyrant DB for odk build
-# Some libs
+#Some libs
 yum install gzip bzip2 bzip2-devel
 
-# Tokyo cabinet
+#Tokyo cabinet
 wget http://fallabs.com/tokyocabinet/tokyocabinet-1.4.47.tar.gz
 tar zxf tokyocabinet-1.4.47.tar.gz
 cd tokyocabinet-1.4.47
@@ -57,10 +57,10 @@ cd tokyocabinet-1.4.47
 make
 make install
 
-# back
+#back
 cd ..
 
-# Tokyo tyrant
+#Tokyo tyrant
 wget http://fallabs.com/tokyotyrant/tokyotyrant-1.1.41.tar.gz
 tar zxf tokyotyrant-1.1.41.tar.gz
 cd tokyotyrant-1.1.41
@@ -68,17 +68,17 @@ cd tokyotyrant-1.1.41
 make
 make install
 
-# back
+#back
 cd ..
 
 # Install git
-# Add the repository
+#Add the repository
 rpm -Uvh http://repo.webtatic.com/yum/centos/5/latest.rpm
 
-# Install the latest version of git
+#Install the latest version of git
 yum install --enablerepo=webtatic git-all
 
-# Download odk from github with git
+#Download odk from github with git
 mkdir odk
 cd odk
 git clone git://github.com/clint-tseng/odkbuild.git
@@ -96,11 +96,8 @@ rake db:dev:start
 # Start Default Server Webrick with 8084 port
 bundle exec rackup config.ru -p 8084
 
-
-# If webrick doesnt work with external private Ips install Thin
-
-# Install alternative server thin
+# Install alternative server thin, only If webrick doesnt work with external private Ips install Thin
 sudo gem install thin
 
-# Start Server with thin -p myport start and that's all, if have problems with rake 1.3.4 maybe you should change the gemfile and bundle install again
+#Start Server with thin -p myport start and that's all, if have problems with rake 1.3.4 maybe you should change the gemfile and bundle install again
 thin -p 8084 start

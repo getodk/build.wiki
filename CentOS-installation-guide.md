@@ -16,6 +16,9 @@ Thanks to [jluis859](https://github.com/jluis859) for these instructions.
   mysql-server\
   mysql-devel
 
+#Somethimes this gives problems with eventmachine so:
+* yum -y install gcc-c++
+
 # Install ruby
 
 * wget http://pyyaml.org/download/libyaml/yaml-0.1.4.tar.gz

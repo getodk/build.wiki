@@ -98,3 +98,6 @@ Thanks to [jluis859](https://github.com/jluis859) for these instructions.
 
 #Start Server with thin -p myport start and that's all, if have problems with rake 1.3.4 maybe you should change the gemfile and bundle install again
 * thin -p 8084 start
+
+#Thin Daemon Mode
+*  bundle exec thin -p 8084 -d start

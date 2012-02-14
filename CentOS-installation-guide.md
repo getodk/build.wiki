@@ -101,3 +101,4 @@ Thanks to [jluis859](https://github.com/jluis859) for these instructions.
 
 #Thin Daemon Mode
 *  bundle exec thin -p 8084 -d start
+*  bundle exec thin -p 8084 -d stop

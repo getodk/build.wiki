@@ -5,6 +5,10 @@ Thanks to [jluis859](https://github.com/jluis859) for these instructions.
 * cd /home/mycentos/install/
 
 # Install dependencies
+* yum grouplist |grep -i Development
+* sudo yum groupinstall "Development Tools"
+* rpm -qa |grep ruby
+
 * sudo yum install httpd-devel\
   openssl-devel\
   zlib-devel\

@@ -1,5 +1,5 @@
-Not much here yet. Check out the [Readme](https://github.com/clint-tseng/odkbuild/blob/master/README.textile) for general information.
+Welcome to the Build wiki!
 
-Other Pages:
+This is mostly a repository of developer-oriented information about Build as a code project.
 
-* [CentOS Installation Guide](https://github.com/clint-tseng/odkbuild/wiki/CentOS-installation-guide)
+Please refer to the [Readme](https://github.com/opendatakit/build/blob/master/README.md) if you are looking for directions to find more general resources, instructions, or help.

@@ -1,5 +1,7 @@
 Thanks to [jluis859](https://github.com/jluis859) for these instructions.
 
+**Note:** these instructions are now somewhat out of date, as we have moved on from Tokyo Tyrant to Postgres. These instructions shall stay in case they remain useful for other reasons, but be warned that you'll have to adjust them.
+
 # Create a dir install in "mycentos" (that is your centos dir).
 * mkdir /home/mycentos/install/
 * cd /home/mycentos/install/

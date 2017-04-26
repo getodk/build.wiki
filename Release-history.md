@@ -3,6 +3,7 @@ _Note:_ There is a version designation on the splash screen of Build, and a diff
 # 2017/04 (0.95 splash, 0.3.0 designation)
 
 ## New features
+- [Offline Build] Open multiple forms in multiple windows! Open/New/Save As now load your new form instance in a new window, so you can work on more than one form at the same time.
 - Freeform language options: you can name your languages whatever you want.
     - Also, Build will now remember your display language and restore it when saving/opening a form.
 - You can now hold shift or ctrl/cmd (win/mac) to select multiple questions at once and move them around together.
@@ -31,11 +32,11 @@ _Note:_ There is a version designation on the splash screen of Build, and a diff
 
 # 2016/11 (0.90 splash, 0.2.0 designation)
 
-## General changes:
-- Upgrade the framework from `node-webkit 0.12` to `nwjs 0.18` (security, performance updates).
+## General changes
+- [Offline Build] Upgrade the framework from `node-webkit 0.12` to `nwjs 0.18` (security, performance updates).
 - Removed interface items that weren't supported (branch; help menu).
 
-## New features:
+## New features
 - Added support for exporting to XLSForm-compliant `.xlsx` files (`File` > `Export to XLSForm`).
 - Added support for uploading forms to ODK Aggregate on GAE.
 - Added UI to allow changing the form name (`Settings` > `Form Properties`).
@@ -47,7 +48,7 @@ _Note:_ There is a version designation on the splash screen of Build, and a diff
 - Added more appearance types for Select One/Many: Minimal (spinner), Table, Horizontal Layout.
 - Added easy constraint builder for checking the number of responses on a Select Many question (Response Count).
 
-## Bug fixes:
+## Bug fixes
 - Fix #36: use the correct field to populate constraint messages.
 - Fix #28: prevent the first data name character from being numeric.
 - Fix #9: Looped groups that are marked as Display on One Screen (field list) should export better for Collect.

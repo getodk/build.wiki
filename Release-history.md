@@ -1,6 +1,6 @@
 _Note:_ There is a version designation on the splash screen of Build, and a different semver number for the offline application builds. The goal is to release 1.0 real soon, and that'll sync up the two numbers.
 
-# 2017/04 (0.95 splash, 0.3.0 designation)
+# 2017/04 (0.95 splash, 0.3.0 designation) [in pre-release]
 
 ## New features
 - [Offline Build] Open multiple forms in multiple windows! Open/New/Save As now load your new form instance in a new window, so you can work on more than one form at the same time.

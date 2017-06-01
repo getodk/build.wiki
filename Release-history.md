@@ -1,6 +1,25 @@
 _Note:_ There is a version designation on the splash screen of Build, and a different semver number for the offline application builds. The goal is to release 1.0 real soon, and that'll sync up the two numbers.
 
-# 2017/04 (0.95 splash, 0.3.0 designation) [in pre-release]
+# 2017/06 (0.95 splash; 0.3.1 designation) [in pre-release]
+
+## New features
+- Create "Other… specify" type questions without messing with relevance logic. Look for the new "Follow-up question" option on Choose One/Select Many questions, which allow you to add a follow-up question to ask given certain answers.
+- New option to specify a custom error message for required field validation.
+- New option to customize a form's name on the device. Look under Edit > Form Properties.
+- Remove multiple questions at once by selecting them all and trying to remove any of them. It will ask what you wish to do.
+- [Offline Build] New completely anonymous usage analytics to help us improve the app for you.
+- [Offline Build] Now checks for new releases and notifies you if one is found.
+
+## Bug fixes
+- #155: [Offline Build] Display Language menu wouldn't update language name as expected.
+- #123: Clarified the explanation of Invalid Text.
+- #151: Media type questions could crash XML export if a media type was not explicitly chosen.
+- #148: `deviceid` metadata questions were not converting to XLSForm correctly.
+- #138: Advanced property section should remember whether it is visible or not.
+- #118: [Online Build] Clicking on the checkmark in a menu yielded undefined behaviour.
+- #107: Uploading a form to a nonexistent Aggregate URL generated a nonsense error.
+
+# 2017/04 (0.95 splash, 0.3.0 designation)
 
 ## New features
 - [Offline Build] Open multiple forms in multiple windows! Open/New/Save As now load your new form instance in a new window, so you can work on more than one form at the same time.

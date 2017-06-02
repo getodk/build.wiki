@@ -19,7 +19,7 @@ _Note:_ There is a version designation on the splash screen of Build, and a diff
 - #118: [Online Build] Clicking on the checkmark in a menu yielded undefined behaviour.
 - #107: Uploading a form to a nonexistent Aggregate URL generated a nonsense error.
 
-# 2017/04 (0.95 splash, 0.3.0 designation)
+# 2017/05 (0.95 splash, 0.3.0 designation)
 
 ## New features
 - [Offline Build] Open multiple forms in multiple windows! Open/New/Save As now load your new form instance in a new window, so you can work on more than one form at the same time.
